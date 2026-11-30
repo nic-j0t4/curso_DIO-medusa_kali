@@ -1,4 +1,8 @@
-<h1 align="center">Santander - Cibersegurança do Zero à prática</h1>
+<div align="center">
+<h1>Cibersegurança do Zero à prática</h1>
+<a><img src="https://www.santander.pt/images/logo-santander.svg" alt="logo-santander" /></a>
+<a><img src="https://assets.dio.me/VTgUqMiPAIgvsFdSvgSnVAB5lrqnNxY_N8h8LknnQys/f:webp/q:80/w:120/L2Fzc2V0cy9kaW9tZS9sb2dvLWZ1bGwuc3Zn" alt="logo-santander" /></a>
+</div>
 
 # Simulando Ataque de Brute Force de Senhas com Medusa no Kali Linux
 
